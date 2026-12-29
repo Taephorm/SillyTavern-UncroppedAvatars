@@ -25,7 +25,7 @@ A [SillyTavern](https://github.com/SillyTavern/SillyTavern) extension that displ
 3. Paste the repository URL below and confirm:
 
 ```text
-https://github.com/Taephorm/SillyTavern-FullAspectAvatars
+https://github.com/Taephorm/SillyTavern-UncroppedAvatars
 ```
 
 4. Reload the page if needed.

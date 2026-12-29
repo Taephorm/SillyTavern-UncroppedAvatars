@@ -25,7 +25,7 @@
 3. 粘贴下方仓库链接并确认安装：
 
 ```text
-https://github.com/Taephorm/SillyTavern-FullAspectAvatars
+https://github.com/Taephorm/SillyTavern-UncroppedAvatars
 ```
 
 4. 安装完成后刷新页面即可使用。
