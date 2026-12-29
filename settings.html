@@ -1,0 +1,46 @@
+<div class="inline-drawer faa_settings">
+    <div class="inline-drawer-toggle inline-drawer-header">
+        <b data-i18n="原比例完整头像">原比例完整头像</b>
+        <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content">
+        <div class="flex-container flexFlowColumn">
+            <label class="checkbox_label" for="faa_enabled">
+                <input type="checkbox" id="faa_enabled" />
+                <span data-i18n="启用（关闭后完全恢复酒馆默认显示）">启用（关闭后完全恢复酒馆默认显示）</span>
+            </label>
+            <label class="checkbox_label" for="faa_release_offscreen">
+                <input type="checkbox" id="faa_release_offscreen" />
+                <span data-i18n="滚出屏幕的头像暂时换回小图">滚出屏幕的头像暂时换回小图</span>
+            </label>
+            <small class="text_muted" data-i18n="只给当前看得见的头像加载原图；滚出屏幕后临时换回酒馆的小缩略图以释放内存，滚回来会自动切回原图。关闭则原图常驻、滚动不闪烁，但更占内存。">只给当前看得见的头像加载原图；滚出屏幕后临时换回酒馆的小缩略图以释放内存，滚回来会自动切回原图。关闭则原图常驻、滚动不闪烁，但更占内存。</small>
+            <label class="checkbox_label" for="faa_free_crop">
+                <input type="checkbox" id="faa_free_crop" />
+                <span data-i18n="自由裁剪（头像裁切框可自由比例拉动）">自由裁剪（头像裁切框可自由比例拉动）</span>
+            </label>
+            <h4 data-i18n="默认框尺寸（角色管理 / 角色详情一致）">默认框尺寸（角色管理 / 角色详情一致）</h4>
+            <div class="flex-container alignItemsBaseline">
+                <h4 for="faa_base_width" class="flex1 margin0" data-i18n="宽度（px）">宽度（px）</h4>
+                <input type="number" id="faa_base_width" class="text_pole widthNatural" min="24" max="200" step="4" />
+            </div>
+            <div class="flex-container alignItemsBaseline">
+                <h4 for="faa_base_height" class="flex1 margin0" data-i18n="高度（px）">高度（px）</h4>
+                <input type="number" id="faa_base_height" class="text_pole widthNatural" min="24" max="300" step="4" />
+            </div>
+            <div class="flex-container alignItemsBaseline">
+                <h4 for="faa_detail_scale" class="flex1 margin0" data-i18n="角色详情放大倍数（相对上述默认框）">角色详情放大倍数（相对上述默认框）</h4>
+                <input type="number" id="faa_detail_scale" class="text_pole widthNatural" min="1" max="3" step="0.1" />
+            </div>
+            <h4 data-i18n="自适应框最大尺寸（展开上限 / 最近聊天 75%）">自适应框最大尺寸（展开上限 / 最近聊天 75%）</h4>
+            <div class="flex-container alignItemsBaseline">
+                <h4 for="faa_max_width" class="flex1 margin0" data-i18n="最大宽度（px）">最大宽度（px）</h4>
+                <input type="number" id="faa_max_width" class="text_pole widthNatural" min="30" max="600" step="10" />
+            </div>
+            <div class="flex-container alignItemsBaseline">
+                <h4 for="faa_max_height" class="flex1 margin0" data-i18n="最大高度（px）">最大高度（px）</h4>
+                <input type="number" id="faa_max_height" class="text_pole widthNatural" min="30" max="900" step="10" />
+            </div>
+            <small class="text_muted" data-i18n="角色管理使用默认框；角色详情默认框按上述倍数等比放大。悬停右下角的斜向双箭头可按原比例展开（外框随图像比例自适应，上限即「自适应框最大尺寸」，不裁切、不放大）。最近聊天保持自适应框，上限为最大尺寸的 75%，不受默认框尺寸影响；聊天窗口沿用酒馆原框上限、列宽固定，不受此处设置影响。已导入时被裁切的头像无法恢复画面。">角色管理使用默认框；角色详情默认框按上述倍数等比放大。悬停右下角的斜向双箭头可按原比例展开（外框随图像比例自适应，上限即「自适应框最大尺寸」，不裁切、不放大）。最近聊天保持自适应框，上限为最大尺寸的 75%，不受默认框尺寸影响；聊天窗口沿用酒馆原框上限、列宽固定，不受此处设置影响。已导入时被裁切的头像无法恢复画面。</small>
+        </div>
+    </div>
+</div>

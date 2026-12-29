@@ -1,0 +1,19 @@
+{
+    "display_name": "原比例完整头像",
+    "loading_order": 200,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Taephorm",
+    "version": "1.3.7",
+    "homePage": "https://github.com/Taephorm/SillyTavern-UncroppedAvatars",
+    "auto_update": true,
+    "i18n": {
+        "en": "i18n/en.json",
+        "en-us": "i18n/en.json",
+        "en-gb": "i18n/en.json",
+        "en-ca": "i18n/en.json",
+        "en-au": "i18n/en.json"
+    }
+}

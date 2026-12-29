@@ -1,0 +1,165 @@
+/* Uncropped Avatars / 原比例完整头像: 默认紧凑框 + 角标点击后按原比例自适应展开 */
+:root {
+    --faa-base-w: 36px;
+    --faa-base-h: 45px;
+    --faa-detail-scale: 1.5;
+    --faa-max-w: 48px;
+    --faa-max-h: 60px;
+}
+
+/* 默认态：角色管理使用紧凑框，按原比例不裁切、不放大 */
+body.faa-enabled #rm_print_characters_block .character_select > .avatar:not(.avatar_collage),
+body.faa-enabled #avatar_div_div.add_avatar.avatar {
+    position: relative !important;
+    display: flex !important;
+    flex: 0 0 auto !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: var(--faa-base-w) !important;
+    height: var(--faa-base-h) !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+    align-self: center;
+    transition: width 0.15s ease, height 0.15s ease;
+}
+
+/* 角色详情默认框：相对角色管理等比放大 */
+body.faa-enabled #avatar_div_div.add_avatar.avatar {
+    width: calc(var(--faa-base-w) * var(--faa-detail-scale)) !important;
+    height: calc(var(--faa-base-h) * var(--faa-detail-scale)) !important;
+}
+
+body.faa-enabled #rm_print_characters_block .character_select > .avatar:not(.avatar_collage) > img,
+body.faa-enabled #avatar_div_div.add_avatar.avatar > #avatar_load_preview {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: scale-down !important;
+    object-position: center !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+
+/* 最近聊天：保持原来的自适应框，上限为原最大宽高的 75%，无角标 */
+body.faa-enabled .welcomePanel .recentChatList .recentChat > .avatar:not(.avatar_collage) {
+    position: relative !important;
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: fit-content !important;
+    height: fit-content !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+    align-self: center;
+}
+
+body.faa-enabled .welcomePanel .recentChatList .recentChat > .avatar:not(.avatar_collage) > img {
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    max-width: calc(var(--faa-max-w) * 0.75) !important;
+    max-height: calc(var(--faa-max-h) * 0.75) !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+
+/* 展开态：外框随图像原始比例自适应，沿用原最大宽高上限，不裁切、不放大 */
+body.faa-enabled #rm_print_characters_block .character_select > .avatar.faa-expanded,
+body.faa-enabled #avatar_div_div.add_avatar.avatar.faa-expanded {
+    display: block !important;
+    width: fit-content !important;
+    height: fit-content !important;
+    z-index: 30 !important;
+    box-shadow: 0 4px 16px var(--black50a) !important;
+}
+
+body.faa-enabled #rm_print_characters_block .character_select > .avatar.faa-expanded > img,
+body.faa-enabled #avatar_div_div.add_avatar.avatar.faa-expanded > #avatar_load_preview {
+    width: auto !important;
+    height: auto !important;
+    max-width: var(--faa-max-w) !important;
+    max-height: var(--faa-max-h) !important;
+    object-fit: contain !important;
+}
+
+/* 右下角透明斜向双箭头按钮（仅角色管理 / 角色详情） */
+body.faa-enabled .faa-expand-btn {
+    position: absolute;
+    right: 2px;
+    bottom: 2px;
+    width: 16px;
+    height: 16px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.9);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
+    font-size: 10px;
+    line-height: 16px;
+    text-align: center;
+    cursor: pointer;
+    opacity: 0;
+    z-index: 5;
+    transition: opacity 0.15s ease;
+}
+
+body.faa-enabled .faa-expand-btn:hover {
+    color: #fff;
+}
+
+body.faa-enabled #rm_print_characters_block .character_select > .avatar:not(.avatar_collage):hover > .faa-expand-btn,
+body.faa-enabled #avatar_div_div.add_avatar.avatar:hover > .faa-expand-btn,
+body.faa-enabled .faa-expanded > .faa-expand-btn {
+    opacity: 1;
+}
+
+/* 聊天窗口：外框随比例自适应，固定头像列宽以免影响正文排版，上限沿用酒馆原框尺寸、不受扩展设置影响 */
+body.faa-enabled.big-avatars #chat .mes .mesAvatarWrapper {
+    width: calc(var(--avatar-base-width) * var(--big-avatar-width-factor, 1.2)) !important;
+}
+
+body.faa-enabled:not(.big-avatars) #chat .mes .mesAvatarWrapper {
+    width: var(--avatar-base-width) !important;
+}
+
+body.faa-enabled #chat .last_mes .mesAvatarWrapper {
+    padding-bottom: 0 !important;
+}
+
+body.faa-enabled #chat .mes .mesAvatarWrapper > .avatar:not(.avatar_collage) {
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: fit-content !important;
+    height: fit-content !important;
+    margin: 0 auto !important;
+    padding-bottom: 0 !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+
+body.faa-enabled #chat .mes .mesAvatarWrapper > .avatar:not(.avatar_collage) > img {
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    max-width: calc(var(--avatar-base-width) * var(--big-avatar-width-factor, 1.2)) !important;
+    max-height: calc(var(--avatar-base-height) * var(--big-avatar-height-factor, 1.8)) !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+
+body.faa-enabled:not(.big-avatars) #chat .mes .mesAvatarWrapper > .avatar:not(.avatar_collage) > img {
+    max-width: var(--avatar-base-width) !important;
+    max-height: var(--avatar-base-height) !important;
+}
+
+/* 允许角色列表文字区收缩，避免宽头像挤坏排版 */
+body.faa-enabled #rm_print_characters_block .character_select > .character_select_container {
+    min-width: 0;
+}
