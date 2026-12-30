@@ -1,0 +1,21 @@
+{
+  "原比例完整头像": "Uncropped Avatars",
+  "启用（关闭后完全恢复酒馆默认显示）": "Enable (disable to restore SillyTavern's default display)",
+  "滚出屏幕的头像暂时换回小图": "Use thumbnails for off-screen avatars",
+  "只给当前看得见的头像加载原图；滚出屏幕后临时换回酒馆的小缩略图以释放内存，滚回来会自动切回原图。关闭则原图常驻、滚动不闪烁，但更占内存。": "Only load full-size images for avatars currently on screen. Off-screen avatars temporarily revert to thumbnails to save memory and switch back automatically when scrolled into view. Disable to keep full-size images loaded (prevents scroll flicker, but uses more memory).",
+  "自由裁剪（头像裁切框可自由比例拉动）": "Freeform crop (unlock aspect ratio in the avatar cropper)",
+  "角色管理 / 角色详情默认展开": "Always expanded (Character List / Character Details)",
+  "不固定聊天窗头像列宽度（不推荐！影响正文排版）": "Chat avatars at full-width (Not recommended! Affects message layout)",
+  "默认框尺寸（角色管理 / 角色详情一致）": "Base frame size (Character List / Character Details)",
+  "宽度（px）": "Width (px)",
+  "高度（px）": "Height (px)",
+  "角色详情放大倍数（相对上述默认框）": "Character Details scale (relative to base frame)",
+  "自适应框最大尺寸（展开上限 / 最近聊天 75%）": "Max adaptive frame size (expanded limit / 75% for Recent Chats)",
+  "最大宽度（px）": "Max width (px)",
+  "最大高度（px）": "Max height (px)",
+  "角色管理使用默认框；角色详情默认框按上述倍数等比放大。悬停右下角的斜向双箭头可按原比例展开（外框随图像比例自适应，上限即「自适应框最大尺寸」，不裁切、不放大）。最近聊天保持自适应框，上限为最大尺寸的 75%，不受默认框尺寸影响；聊天窗口沿用酒馆原框上限、列宽固定，不受此处设置影响。已导入时被裁切的头像无法恢复画面。": "Character List uses the base frame, while the Character Details panel scales it by the factor above. Hover over an avatar and click the diagonal arrows in the bottom-right corner to expand it to its original aspect ratio (capped by \"Max adaptive frame size\", without cropping or upscaling). Recent Chats always use adaptive frames capped at 75% of that max size, unaffected by the base frame size. Chat window avatars keep SillyTavern's own size limits and fixed column width, unaffected by these settings. Avatars already cropped during import cannot be restored.",
+  "按原比例展开 / 收起": "Expand / collapse (original aspect ratio)",
+  "按原比例展开头像": "Expand avatar at original aspect ratio",
+  "收起": "Collapse",
+  "收起头像": "Collapse avatar"
+}
