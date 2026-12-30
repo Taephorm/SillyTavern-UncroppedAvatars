@@ -119,11 +119,11 @@ body.faa-enabled .faa-expanded > .faa-expand-btn {
 }
 
 /* 聊天窗口：外框随比例自适应，固定头像列宽以免影响正文排版，上限沿用酒馆原框尺寸、不受扩展设置影响 */
-body.faa-enabled.big-avatars #chat .mes .mesAvatarWrapper {
+body.faa-enabled.big-avatars:not(.faa-free-chat-column) #chat .mes .mesAvatarWrapper {
     width: calc(var(--avatar-base-width) * var(--big-avatar-width-factor, 1.2)) !important;
 }
 
-body.faa-enabled:not(.big-avatars) #chat .mes .mesAvatarWrapper {
+body.faa-enabled:not(.big-avatars):not(.faa-free-chat-column) #chat .mes .mesAvatarWrapper {
     width: var(--avatar-base-width) !important;
 }
 
@@ -157,6 +157,15 @@ body.faa-enabled #chat .mes .mesAvatarWrapper > .avatar:not(.avatar_collage) > i
 body.faa-enabled:not(.big-avatars) #chat .mes .mesAvatarWrapper > .avatar:not(.avatar_collage) > img {
     max-width: var(--avatar-base-width) !important;
     max-height: var(--avatar-base-height) !important;
+}
+
+/* 不固定聊天窗头像列宽度（可选，不推荐）：列宽随头像实际比例宽度变化，宽图会撑开列宽影响正文排版 */
+body.faa-enabled.faa-free-chat-column #chat .mes .mesAvatarWrapper {
+    width: auto !important;
+}
+
+body.faa-enabled.faa-free-chat-column #chat .mes .mesAvatarWrapper > .avatar:not(.avatar_collage) > img {
+    max-width: none !important;
 }
 
 /* 允许角色列表文字区收缩，避免宽头像挤坏排版 */

@@ -13,6 +13,8 @@ const DEFAULTS = {
     maxHeight: 60,
     releaseOffscreen: true,
     freeCrop: true,
+    defaultExpanded: false,
+    freeChatColumn: false,
 };
 const FULL_STATE = 'full';
 const THUMB_STATE = 'thumb';
@@ -239,6 +241,23 @@ function injectButtons(root = document) {
     root.querySelectorAll?.(EXPANDABLE_SELECTOR).forEach(injectButton);
 }
 
+function applyExpandedState(box, expanded) {
+    const btn = box.querySelector(`.${BTN_CLASS}`);
+    box.classList.toggle(EXPANDED_CLASS, expanded);
+    if (btn) {
+        btn.classList.toggle('is-expanded', expanded);
+        btn.title = expanded ? '收起' : '按原比例展开 / 收起';
+        btn.setAttribute('aria-label', expanded ? '收起头像' : '按原比例展开头像');
+        btn.dataset.i18n = expanded ? '[title]收起;[aria-label]收起头像' : '[title]按原比例展开 / 收起;[aria-label]按原比例展开头像';
+        const icon = btn.querySelector('i');
+        if (icon) icon.className = expanded ? COLLAPSE_ICON : EXPAND_ICON;
+    }
+    if (expanded) {
+        const img = box.querySelector('img');
+        if (img) handleImage(img);
+    }
+}
+
 function onExpandClick(event) {
     if (!settings.enabled) return;
     const btn = event.target instanceof Element ? event.target.closest(`.${BTN_CLASS}`) : null;
@@ -247,17 +266,22 @@ function onExpandClick(event) {
     event.stopPropagation();
     const box = btn.closest(EXPANDABLE_SELECTOR);
     if (!box) return;
-    const expanded = box.classList.toggle(EXPANDED_CLASS);
-    btn.classList.toggle('is-expanded', expanded);
-    btn.title = expanded ? '收起' : '按原比例展开 / 收起';
-    btn.setAttribute('aria-label', expanded ? '收起头像' : '按原比例展开头像');
-    btn.dataset.i18n = expanded ? '[title]收起;[aria-label]收起头像' : '[title]按原比例展开 / 收起;[aria-label]按原比例展开头像';
-    const icon = btn.querySelector('i');
-    if (icon) icon.className = expanded ? COLLAPSE_ICON : EXPAND_ICON;
-    if (expanded) {
-        const img = box.querySelector('img');
-        if (img) handleImage(img);
+    applyExpandedState(box, !box.classList.contains(EXPANDED_CLASS));
+}
+
+/** 勾选「角色管理 / 角色详情默认展开」时，让这两个区域的头像保持展开态 */
+function applyDefaultExpansion(root = document) {
+    if (!settings.enabled || !settings.defaultExpanded) return;
+    const boxes = [];
+    if (root instanceof Element && root.matches?.(EXPANDABLE_SELECTOR)) boxes.push(root);
+    root.querySelectorAll?.(EXPANDABLE_SELECTOR).forEach(box => boxes.push(box));
+    for (const box of boxes) {
+        if (!box.classList.contains(EXPANDED_CLASS)) applyExpandedState(box, true);
     }
+}
+
+function setAllExpanded(expanded) {
+    document.querySelectorAll(EXPANDABLE_SELECTOR).forEach(box => applyExpandedState(box, expanded));
 }
 
 /** 解除裁切框的固定 2:3 比例，让蓝色框四边与四角可自由拉动，并阻止服务端再强制缩放成 512×768 */
@@ -324,6 +348,9 @@ const mutationObserver = new MutationObserver(mutations => {
                 if (node.matches?.(CROP_IMAGE_SELECTOR)) watchCropImage(node);
                 node.querySelectorAll?.(CROP_IMAGE_SELECTOR).forEach(watchCropImage);
                 injectButtons(node);
+                applyDefaultExpansion(node);
+                const parentBox = node.closest?.(EXPANDABLE_SELECTOR);
+                if (parentBox) applyDefaultExpansion(parentBox);
             }
             for (const node of mutation.removedNodes) {
                 if (node.nodeType !== Node.ELEMENT_NODE) continue;
@@ -348,8 +375,10 @@ function enable() {
     active = true;
     applySizes();
     document.body.classList.add('faa-enabled');
+    document.body.classList.toggle('faa-free-chat-column', Boolean(settings.freeChatColumn));
     document.addEventListener('click', onExpandClick, true);
     injectButtons();
+    applyDefaultExpansion();
     scanAll();
     if (settings.freeCrop) scanCropImages();
     mutationObserver.observe(document.body, {
@@ -364,6 +393,7 @@ function disable() {
     if (!active) return;
     active = false;
     document.body.classList.remove('faa-enabled');
+    document.body.classList.remove('faa-free-chat-column');
     document.removeEventListener('click', onExpandClick, true);
     mutationObserver.disconnect();
     restoreAllCropImages();
@@ -404,6 +434,8 @@ async function initSettings() {
     const $enabled = $panel.find('#faa_enabled');
     const $release = $panel.find('#faa_release_offscreen');
     const $freeCrop = $panel.find('#faa_free_crop');
+    const $defaultExpanded = $panel.find('#faa_default_expanded');
+    const $freeChatColumn = $panel.find('#faa_free_chat_column');
     const $baseW = $panel.find('#faa_base_width');
     const $baseH = $panel.find('#faa_base_height');
     const $detailScale = $panel.find('#faa_detail_scale');
@@ -413,6 +445,8 @@ async function initSettings() {
     $enabled.prop('checked', Boolean(settings.enabled));
     $release.prop('checked', Boolean(settings.releaseOffscreen));
     $freeCrop.prop('checked', Boolean(settings.freeCrop));
+    $defaultExpanded.prop('checked', Boolean(settings.defaultExpanded));
+    $freeChatColumn.prop('checked', Boolean(settings.freeChatColumn));
     $baseW.val(settings.baseWidth);
     $baseH.val(settings.baseHeight);
     $detailScale.val(settings.detailScale);
@@ -432,6 +466,18 @@ async function initSettings() {
     $freeCrop.on('change', () => {
         settings.freeCrop = Boolean($freeCrop.prop('checked'));
         if (settings.freeCrop) scanCropImages(); else restoreAllCropImages();
+        saveSettingsDebounced();
+    });
+    $defaultExpanded.on('change', () => {
+        settings.defaultExpanded = Boolean($defaultExpanded.prop('checked'));
+        if (active) setAllExpanded(settings.defaultExpanded);
+        saveSettingsDebounced();
+    });
+    $freeChatColumn.on('change', () => {
+        settings.freeChatColumn = Boolean($freeChatColumn.prop('checked'));
+        if (settings.enabled) {
+            document.body.classList.toggle('faa-free-chat-column', Boolean(settings.freeChatColumn));
+        }
         saveSettingsDebounced();
     });
     const bindSize = ($input, key, min, max, precision = 0) => {
