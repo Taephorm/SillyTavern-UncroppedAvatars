@@ -1,0 +1,21 @@
+{
+  "原比例完整头像": "Avatars sans recadrage",
+  "启用（关闭后完全恢复酒馆默认显示）": "Activer (désactiver pour restaurer entièrement l'affichage par défaut de SillyTavern)",
+  "滚出屏幕的头像暂时换回小图": "Utiliser des vignettes pour les avatars hors écran",
+  "只给当前看得见的头像加载原图；滚出屏幕后临时换回酒馆的小缩略图以释放内存，滚回来会自动切回原图。关闭则原图常驻、滚动不闪烁，但更占内存。": "Ne charger les images d'origine que pour les avatars visibles à l'écran ; une fois hors écran, ils reviennent temporairement à la vignette de SillyTavern pour libérer de la mémoire et redeviennent automatiquement l'image d'origine au retour dans l'écran. Désactiver pour garder les images d'origine en permanence (pas de scintillement au défilement, mais plus de mémoire utilisée).",
+  "自由裁剪（头像裁切框可自由比例拉动）": "Recadrage libre (le cadre de recadrage de l'avatar peut être étiré librement)",
+  "角色管理 / 角色详情默认展开": "Toujours développés (Liste des personnages / Détails du personnage)",
+  "不固定聊天窗头像列宽度（不推荐！影响正文排版）": "Avatars de chat pleine largeur (Non recommandé ! Affecte la mise en page des messages)",
+  "默认框尺寸（角色管理 / 角色详情一致）": "Taille du cadre de base (Liste des personnages / Détails du personnage)",
+  "宽度（px）": "Largeur (px)",
+  "高度（px）": "Hauteur (px)",
+  "角色详情放大倍数（相对上述默认框）": "Facteur d'agrandissement des détails du personnage (par rapport au cadre de base)",
+  "自适应框最大尺寸（展开上限 / 最近聊天 75%）": "Taille maximale du cadre adaptatif (limite d'expansion / 75 % pour les discussions récentes)",
+  "最大宽度（px）": "Largeur maximale (px)",
+  "最大高度（px）": "Hauteur maximale (px)",
+  "角色管理使用默认框；角色详情默认框按上述倍数等比放大。悬停右下角的斜向双箭头可按原比例展开（外框随图像比例自适应，上限即「自适应框最大尺寸」，不裁切、不放大）。最近聊天保持自适应框，上限为最大尺寸的 75%，不受默认框尺寸影响；聊天窗口沿用酒馆原框上限、列宽固定，不受此处设置影响。已导入时被裁切的头像无法恢复画面。": "La Liste des personnages utilise le cadre de base ; les Détails du personnage agrandissent ce cadre proportionnellement selon le facteur ci-dessus. Survolez un avatar et cliquez sur les doubles flèches diagonales en bas à droite pour le développer selon son rapport d'origine (le cadre extérieur s'adapte au rapport de l'image, plafonné par « Taille maximale du cadre adaptatif », sans recadrage ni agrandissement). Les discussions récentes utilisent toujours un cadre adaptatif, plafonné à 75 % de cette taille maximale, sans être affectées par la taille du cadre de base ; la fenêtre de chat conserve les limites d'origine de SillyTavern et une largeur de colonne fixe, sans être affectée par ces réglages. Les avatars déjà recadrés lors de l'import ne peuvent pas être restaurés.",
+  "按原比例展开 / 收起": "Développer / réduire (rapport d'origine)",
+  "按原比例展开头像": "Développer l'avatar au rapport d'origine",
+  "收起": "Réduire",
+  "收起头像": "Réduire l'avatar"
+}

@@ -1,0 +1,21 @@
+{
+  "原比例完整头像": "Avatares sin recorte",
+  "启用（关闭后完全恢复酒馆默认显示）": "Activar (desactivar para restaurar por completo la visualización predeterminada de SillyTavern)",
+  "滚出屏幕的头像暂时换回小图": "Usar miniaturas para avatares fuera de pantalla",
+  "只给当前看得见的头像加载原图；滚出屏幕后临时换回酒馆的小缩略图以释放内存，滚回来会自动切回原图。关闭则原图常驻、滚动不闪烁，但更占内存。": "Cargar la imagen original solo para los avatares visibles en pantalla; al salir de la pantalla, el avatar vuelve temporalmente a la miniatura de SillyTavern para liberar memoria y vuelve automáticamente a la imagen original al desplazarse de nuevo a la vista. Desactivar para mantener las imágenes originales siempre cargadas (evita parpadeos al desplazarse, pero consume más memoria).",
+  "自由裁剪（头像裁切框可自由比例拉动）": "Recorte libre (el marco de recorte del avatar se puede arrastrar libremente)",
+  "角色管理 / 角色详情默认展开": "Siempre expandidos (Lista de personajes / Detalles del personaje)",
+  "不固定聊天窗头像列宽度（不推荐！影响正文排版）": "Avatares del chat a ancho completo (¡No recomendado! Afecta la maquetación del texto)",
+  "默认框尺寸（角色管理 / 角色详情一致）": "Tamaño del marco predeterminado (Lista de personajes / Detalles del personaje)",
+  "宽度（px）": "Ancho (px)",
+  "高度（px）": "Alto (px)",
+  "角色详情放大倍数（相对上述默认框）": "Factor de ampliación de Detalles del personaje (respecto al marco predeterminado)",
+  "自适应框最大尺寸（展开上限 / 最近聊天 75%）": "Tamaño máximo del marco adaptable (límite de expansión / 75 % para Chats recientes)",
+  "最大宽度（px）": "Ancho máximo (px)",
+  "最大高度（px）": "Alto máximo (px)",
+  "角色管理使用默认框；角色详情默认框按上述倍数等比放大。悬停右下角的斜向双箭头可按原比例展开（外框随图像比例自适应，上限即「自适应框最大尺寸」，不裁切、不放大）。最近聊天保持自适应框，上限为最大尺寸的 75%，不受默认框尺寸影响；聊天窗口沿用酒馆原框上限、列宽固定，不受此处设置影响。已导入时被裁切的头像无法恢复画面。": "La Lista de personajes usa el marco predeterminado; los Detalles del personaje amplían ese marco proporcionalmente según el factor anterior. Pasa el cursor sobre un avatar y haz clic en las flechas diagonales de la esquina inferior derecha para expandirlo en su proporción original (el marco exterior se adapta a la proporción de la imagen, con el límite «Tamaño máximo del marco adaptable», sin recortar ni ampliar). Los Chats recientes usan siempre marcos adaptables, con un límite del 75 % de ese tamaño máximo, sin verse afectados por el tamaño del marco predeterminado; la ventana de chat mantiene los límites originales de SillyTavern y el ancho de columna fijo, sin verse afectada por estos ajustes. Los avatares ya recortados durante la importación no se pueden restaurar.",
+  "按原比例展开 / 收起": "Expandir / contraer (proporción original)",
+  "按原比例展开头像": "Expandir avatar en su proporción original",
+  "收起": "Contraer",
+  "收起头像": "Contraer avatar"
+}

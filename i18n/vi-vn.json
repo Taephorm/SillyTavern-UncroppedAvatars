@@ -1,0 +1,21 @@
+{
+  "原比例完整头像": "Ảnh đại diện không bị cắt",
+  "启用（关闭后完全恢复酒馆默认显示）": "Bật (tắt để khôi phục hoàn toàn hiển thị mặc định của SillyTavern)",
+  "滚出屏幕的头像暂时换回小图": "Ảnh đại diện ngoài màn hình tạm thời chuyển về ảnh thu nhỏ",
+  "只给当前看得见的头像加载原图；滚出屏幕后临时换回酒馆的小缩略图以释放内存，滚回来会自动切回原图。关闭则原图常驻、滚动不闪烁，但更占内存。": "Chỉ tải ảnh gốc cho những ảnh đại diện đang hiển thị trên màn hình; khi cuộn ra ngoài, ảnh tạm chuyển về ảnh thu nhỏ của SillyTavern để giải phóng bộ nhớ và tự động chuyển lại ảnh gốc khi cuộn vào. Tắt để giữ ảnh gốc thường trực (không nhấp nháy khi cuộn nhưng tốn bộ nhớ hơn).",
+  "自由裁剪（头像裁切框可自由比例拉动）": "Cắt tự do (có thể kéo khung cắt ảnh đại diện theo tỷ lệ tùy ý)",
+  "角色管理 / 角色详情默认展开": "Mặc định mở rộng (Danh sách nhân vật / Chi tiết nhân vật)",
+  "不固定聊天窗头像列宽度（不推荐！影响正文排版）": "Không cố định độ rộng cột ảnh đại diện trong chat (Không khuyến khích! Ảnh hưởng bố cục nội dung)",
+  "默认框尺寸（角色管理 / 角色详情一致）": "Kích thước khung mặc định (Danh sách nhân vật / Chi tiết nhân vật)",
+  "宽度（px）": "Chiều rộng (px)",
+  "高度（px）": "Chiều cao (px)",
+  "角色详情放大倍数（相对上述默认框）": "Hệ số phóng to Chi tiết nhân vật (so với khung mặc định ở trên)",
+  "自适应框最大尺寸（展开上限 / 最近聊天 75%）": "Kích thước tối đa của khung tự thích ứng (giới hạn mở rộng / 75% cho Chat gần đây)",
+  "最大宽度（px）": "Chiều rộng tối đa (px)",
+  "最大高度（px）": "Chiều cao tối đa (px)",
+  "角色管理使用默认框；角色详情默认框按上述倍数等比放大。悬停右下角的斜向双箭头可按原比例展开（外框随图像比例自适应，上限即「自适应框最大尺寸」，不裁切、不放大）。最近聊天保持自适应框，上限为最大尺寸的 75%，不受默认框尺寸影响；聊天窗口沿用酒馆原框上限、列宽固定，不受此处设置影响。已导入时被裁切的头像无法恢复画面。": "Danh sách nhân vật dùng khung mặc định; Chi tiết nhân vật phóng to khung mặc định theo hệ số trên. Rê chuột vào ảnh đại diện và nhấp vào mũi tên chéo ở góc dưới bên phải để mở rộng theo tỷ lệ gốc (khung ngoài tự thích ứng theo tỷ lệ ảnh, giới hạn là \"Kích thước tối đa của khung tự thích ứng\", không cắt, không phóng to). Chat gần đây luôn dùng khung tự thích ứng, giới hạn 75% kích thước tối đa, không bị ảnh hưởng bởi kích thước khung mặc định; cửa sổ chat giữ giới hạn khung gốc của SillyTavern, độ rộng cột cố định, không bị ảnh hưởng bởi cài đặt này. Ảnh đại diện đã bị cắt khi nhập không thể khôi phục.",
+  "按原比例展开 / 收起": "Mở rộng / thu gọn theo tỷ lệ gốc",
+  "按原比例展开头像": "Mở rộng ảnh đại diện theo tỷ lệ gốc",
+  "收起": "Thu gọn",
+  "收起头像": "Thu gọn ảnh đại diện"
+}

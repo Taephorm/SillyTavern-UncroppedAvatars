@@ -1,0 +1,21 @@
+{
+  "原比例完整头像": "Unbeschnittene Avatare",
+  "启用（关闭后完全恢复酒馆默认显示）": "Aktivieren (deaktivieren stellt die Standardanzeige von SillyTavern vollständig wieder her)",
+  "滚出屏幕的头像暂时换回小图": "Vorschaubilder für Avatare außerhalb des Bildschirms verwenden",
+  "只给当前看得见的头像加载原图；滚出屏幕后临时换回酒馆的小缩略图以释放内存，滚回来会自动切回原图。关闭则原图常驻、滚动不闪烁，但更占内存。": "Nur für aktuell sichtbare Avatare das Originalbild laden; außerhalb des Bildschirms wird vorübergehend auf das kleine Vorschaubild von SillyTavern zurückgegriffen, um Speicher freizugeben, und beim Zurückscrollen automatisch wieder auf das Original gewechselt. Deaktivieren hält die Originalbilder dauerhaft geladen (kein Flackern beim Scrollen, aber mehr Speicherverbrauch).",
+  "自由裁剪（头像裁切框可自由比例拉动）": "Freies Zuschneiden (Zuschneiderahmen des Avatars kann frei in der Proportion gezogen werden)",
+  "角色管理 / 角色详情默认展开": "Standardmäßig aufgeklappt (Charakterliste / Charakterdetails)",
+  "不固定聊天窗头像列宽度（不推荐！影响正文排版）": "Avatare im Chat in voller Breite (Nicht empfohlen! Beeinflusst das Textlayout)",
+  "默认框尺寸（角色管理 / 角色详情一致）": "Größe des Standardrahmens (Charakterliste / Charakterdetails)",
+  "宽度（px）": "Breite (px)",
+  "高度（px）": "Höhe (px)",
+  "角色详情放大倍数（相对上述默认框）": "Vergrößerungsfaktor Charakterdetails (relativ zum Standardrahmen)",
+  "自适应框最大尺寸（展开上限 / 最近聊天 75%）": "Maximale Größe des adaptiven Rahmens (Aufklapp-Limit / 75 % für Letzte Chats)",
+  "最大宽度（px）": "Maximale Breite (px)",
+  "最大高度（px）": "Maximale Höhe (px)",
+  "角色管理使用默认框；角色详情默认框按上述倍数等比放大。悬停右下角的斜向双箭头可按原比例展开（外框随图像比例自适应，上限即「自适应框最大尺寸」，不裁切、不放大）。最近聊天保持自适应框，上限为最大尺寸的 75%，不受默认框尺寸影响；聊天窗口沿用酒馆原框上限、列宽固定，不受此处设置影响。已导入时被裁切的头像无法恢复画面。": "Die Charakterliste nutzt den Standardrahmen; die Charakterdetails vergrößern ihn proportional um den obigen Faktor. Fahre mit der Maus über einen Avatar und klicke auf die diagonalen Pfeile unten rechts, um ihn im Originalverhältnis aufzuklappen (der äußere Rahmen passt sich dem Bildverhältnis an, begrenzt durch „Maximale Größe des adaptiven Rahmens“, ohne Zuschneiden oder Vergrößern). Letzte Chats nutzen immer adaptive Rahmen, begrenzt auf 75 % dieser Maximalgröße, unabhängig von der Standardrahmengröße; das Chatfenster behält die ursprünglichen Grenzen von SillyTavern und die feste Spaltenbreite bei und ist von diesen Einstellungen nicht betroffen. Bereits beim Import zugeschnittene Avatare können nicht wiederhergestellt werden.",
+  "按原比例展开 / 收起": "Im Originalverhältnis aufklappen / einklappen",
+  "按原比例展开头像": "Avatar im Originalverhältnis aufklappen",
+  "收起": "Einklappen",
+  "收起头像": "Avatar einklappen"
+}

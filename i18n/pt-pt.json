@@ -1,0 +1,21 @@
+{
+  "原比例完整头像": "Avatares sem cortes",
+  "启用（关闭后完全恢复酒馆默认显示）": "Ativar (desativar para restaurar totalmente a exibição padrão do SillyTavern)",
+  "滚出屏幕的头像暂时换回小图": "Usar miniaturas para avatares fora do ecrã",
+  "只给当前看得见的头像加载原图；滚出屏幕后临时换回酒馆的小缩略图以释放内存，滚回来会自动切回原图。关闭则原图常驻、滚动不闪烁，但更占内存。": "Carregar a imagem original apenas para os avatares visíveis no ecrã; ao sair do ecrã, o avatar volta temporariamente à miniatura do SillyTavern para libertar memória e regressa automaticamente à imagem original ao voltar ao ecrã. Desativar para manter as imagens originais sempre carregadas (evita tremuras ao deslizar, mas consome mais memória).",
+  "自由裁剪（头像裁切框可自由比例拉动）": "Corte livre (a caixa de corte do avatar pode ser arrastada em qualquer proporção)",
+  "角色管理 / 角色详情默认展开": "Sempre expandidos (Lista de personagens / Detalhes do personagem)",
+  "不固定聊天窗头像列宽度（不推荐！影响正文排版）": "Avatares do chat em largura total (Não recomendado! Afeta a disposição do texto)",
+  "默认框尺寸（角色管理 / 角色详情一致）": "Tamanho da moldura padrão (Lista de personagens / Detalhes do personagem)",
+  "宽度（px）": "Largura (px)",
+  "高度（px）": "Altura (px)",
+  "角色详情放大倍数（相对上述默认框）": "Fator de ampliação dos Detalhes do personagem (relativo à moldura padrão)",
+  "自适应框最大尺寸（展开上限 / 最近聊天 75%）": "Tamanho máximo da moldura adaptativa (limite de expansão / 75% para Chats recentes)",
+  "最大宽度（px）": "Largura máxima (px)",
+  "最大高度（px）": "Altura máxima (px)",
+  "角色管理使用默认框；角色详情默认框按上述倍数等比放大。悬停右下角的斜向双箭头可按原比例展开（外框随图像比例自适应，上限即「自适应框最大尺寸」，不裁切、不放大）。最近聊天保持自适应框，上限为最大尺寸的 75%，不受默认框尺寸影响；聊天窗口沿用酒馆原框上限、列宽固定，不受此处设置影响。已导入时被裁切的头像无法恢复画面。": "A Lista de personagens usa a moldura padrão; os Detalhes do personagem ampliam essa moldura proporcionalmente pelo fator acima. Passe o rato sobre um avatar e clique nas setas diagonais no canto inferior direito para o expandir na proporção original (a moldura exterior adapta-se à proporção da imagem, com o limite «Tamanho máximo da moldura adaptativa», sem cortar nem ampliar). Os Chats recentes usam sempre molduras adaptativas, com limite de 75% desse tamanho máximo, sem serem afetados pelo tamanho da moldura padrão; a janela de chat mantém os limites originais do SillyTavern e a largura de coluna fixa, sem serem afetados por estas definições. Os avatares já cortados durante a importação não podem ser restaurados.",
+  "按原比例展开 / 收起": "Expandir / recolher (proporção original)",
+  "按原比例展开头像": "Expandir avatar na proporção original",
+  "收起": "Recolher",
+  "收起头像": "Recolher avatar"
+}

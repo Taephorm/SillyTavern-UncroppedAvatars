@@ -1,0 +1,21 @@
+{
+  "原比例完整头像": "Avatar senza ritaglio",
+  "启用（关闭后完全恢复酒馆默认显示）": "Attiva (disattiva per ripristinare completamente la visualizzazione predefinita di SillyTavern)",
+  "滚出屏幕的头像暂时换回小图": "Usa miniature per gli avatar fuori schermo",
+  "只给当前看得见的头像加载原图；滚出屏幕后临时换回酒馆的小缩略图以释放内存，滚回来会自动切回原图。关闭则原图常驻、滚动不闪烁，但更占内存。": "Carica l'immagine originale solo per gli avatar attualmente visibili; uscendo dallo schermo l'avatar torna temporaneamente alla miniatura di SillyTavern per liberare memoria e torna automaticamente all'immagine originale quando rientra. Disattiva per mantenere sempre caricate le immagini originali (evita sfarfallii durante lo scorrimento, ma usa più memoria).",
+  "自由裁剪（头像裁切框可自由比例拉动）": "Ritaglio libero (il riquadro di ritaglio dell'avatar può essere trascinato liberamente)",
+  "角色管理 / 角色详情默认展开": "Sempre espansi (Elenco personaggi / Dettagli personaggio)",
+  "不固定聊天窗头像列宽度（不推荐！影响正文排版）": "Avatar in chat a larghezza piena (Non consigliato! Influisce sul layout del testo)",
+  "默认框尺寸（角色管理 / 角色详情一致）": "Dimensione riquadro predefinito (Elenco personaggi / Dettagli personaggio)",
+  "宽度（px）": "Larghezza (px)",
+  "高度（px）": "Altezza (px)",
+  "角色详情放大倍数（相对上述默认框）": "Fattore di ingrandimento Dettagli personaggio (rispetto al riquadro predefinito)",
+  "自适应框最大尺寸（展开上限 / 最近聊天 75%）": "Dimensione massima del riquadro adattivo (limite di espansione / 75% per Chat recenti)",
+  "最大宽度（px）": "Larghezza massima (px)",
+  "最大高度（px）": "Altezza massima (px)",
+  "角色管理使用默认框；角色详情默认框按上述倍数等比放大。悬停右下角的斜向双箭头可按原比例展开（外框随图像比例自适应，上限即「自适应框最大尺寸」，不裁切、不放大）。最近聊天保持自适应框，上限为最大尺寸的 75%，不受默认框尺寸影响；聊天窗口沿用酒馆原框上限、列宽固定，不受此处设置影响。已导入时被裁切的头像无法恢复画面。": "L'Elenco personaggi usa il riquadro predefinito; i Dettagli personaggio ingrandiscono tale riquadro proporzionalmente secondo il fattore sopra. Passa il cursore su un avatar e fai clic sulle doppie frecce diagonali in basso a destra per espanderlo nel rapporto originale (il riquadro esterno si adatta al rapporto dell'immagine, con limite «Dimensione massima del riquadro adattivo», senza ritagli né ingrandimenti). Le Chat recenti usano sempre riquadri adattivi, con limite al 75% di quella dimensione massima, senza essere influenzate dalla dimensione del riquadro predefinito; la finestra di chat mantiene i limiti originali di SillyTavern e la larghezza della colonna fissa, senza essere influenzata da queste impostazioni. Gli avatar già ritagliati durante l'importazione non possono essere ripristinati.",
+  "按原比例展开 / 收起": "Espandi / comprimi (rapporto originale)",
+  "按原比例展开头像": "Espandi avatar nel rapporto originale",
+  "收起": "Comprimi",
+  "收起头像": "Comprimi avatar"
+}
